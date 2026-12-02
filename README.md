@@ -109,4 +109,18 @@ MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur. Questions come from the O
 </details>
 </details>
 
+<details>
+<summary>❄</summary>
+
+```text
+24 Dec, 21:30 · buzz order
+  Team Sofa       0.41 s
+  Team Kitchen    0.55 s
+  Team Roof      -0.02 s
+```
+
+Team Roof buzzed before the question. It has a list.
+
+</details>
+
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
