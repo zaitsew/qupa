@@ -94,21 +94,6 @@ git config core.hooksPath .githooks     # run ./check.sh before every push
 
 MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur. Questions come from the Open Trivia Database (opentdb.com) under CC BY-SA 4.0.
 
-<details>
-<summary>?</summary>
-
-**Question 5,273 of 5,272.** Which one is born with fur and open eyes, able to move within hours?
-
-<kbd>A&nbsp;Rabbit</kbd> <kbd>B&nbsp;Hare</kbd> <kbd>C&nbsp;Kitten</kbd> <kbd>D&nbsp;Mouse</kbd>
-
-<details>
-<summary>Answer</summary>
-
-**B.** Leverets are born ready to go. Rabbit kits are born bald and blind. Open Trivia DB never asks this one, so the game does not either.
-
-</details>
-</details>
-
 <details><summary>❄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:30 · buzz order
