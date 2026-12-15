@@ -105,3 +105,12 @@ MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur. Questions come from the O
   Team Kitchen    0.55 s
   Team Roof      -0.02 s
 Team Roof buzzed before the question. It has a list.">
+
+---
+
+<p align="center">
+  <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zaitsew">github.com/zaitsew</a> · <a href="https://zaitsew.com">zaitsew.com</a> · <a href="https://fafutur.com">fafutur.com</a>
+</p>
