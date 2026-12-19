@@ -90,6 +90,10 @@ git config core.hooksPath .githooks     # run ./check.sh before every push
 | [docs/privacy.md](docs/privacy.md) | The privacy policy |
 | [docs/PLAY-STORE.md](docs/PLAY-STORE.md) | Play Console answers and listing notes |
 
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur. Questions come from the Open Trivia Database (opentdb.com) under CC BY-SA 4.0.
