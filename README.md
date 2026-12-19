@@ -98,15 +98,16 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 
 MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur. Questions come from the Open Trivia Database (opentdb.com) under CC BY-SA 4.0.
 
----
-
-## Easter egg
+<details>
+<summary>🎄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:30 · buzz order
   Team Sofa       0.41 s
   Team Kitchen    0.55 s
   Team Roof      -0.02 s
 Team Roof buzzed before the question. It has a list.">
+
+</details>
 
 ---
 
