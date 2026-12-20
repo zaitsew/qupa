@@ -4,7 +4,7 @@
   "summary": "Scan a QR code on your Google TV, play on your phone. No app, no account.",
   "accent": "#A78BFA",
   "accent_dark": "#A78BFA",
-  "status": "building",
+  "status": "live",
   "kind": "app",
   "platforms": ["Android TV"],
   "pills": ["Open source", "No account"],
