@@ -1,5 +1,5 @@
 <!-- Pictures: docs/readme/spec.json, drawn by readme-kit. Do not edit the SVGs by hand. -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Qupa: the party quiz where phones are the buzzers. Building, App, Android TV, Open source, No account." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Qupa: the party quiz where phones are the buzzers. Live, App, Android TV, Open source, No account." width="100%"></picture>
 
 **Open Qupa on the TV, scan the QR code, type a nickname and buzz in.**
 Nobody installs an app and nobody makes an account. The TV serves the game on your home network, so nothing goes through the internet. It is a free, MIT-licensed party quiz for Google TV and Android TV.
