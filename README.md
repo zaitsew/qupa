@@ -61,7 +61,7 @@ Full text: [docs/privacy.md](docs/privacy.md).
 
 ```sh
 ./check.sh                              # unit tests + lint + debug build (the gate)
-git config core.hooksPath .githooks     # run ./check.sh before every push
+git config core.hooksPath .githooks     # turn on the repo's commit and push hooks
 ./check.sh usage                        # prints telemetry=none
 ./gradlew :core:devServer               # the game server on your laptop, with bot players
 ```
