@@ -35,6 +35,10 @@ Nobody installs an app and nobody makes an account. The TV serves the game on yo
 
 ## Quick start
 
+Install it from Google Play: <https://play.google.com/store/apps/details?id=com.fabriquefutur.qupa>
+
+Or build it from source and install it with `adb`:
+
 ```sh
 git clone https://github.com/zaitsew/qupa && cd qupa
 echo "sdk.dir=$HOME/Library/Android/sdk" > local.properties   # your Android SDK path
